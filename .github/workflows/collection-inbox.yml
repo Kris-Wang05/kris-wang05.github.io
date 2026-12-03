@@ -1,0 +1,31 @@
+name: Collection Inbox
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Sunday 23:23 UTC is Monday 07:23 in Shanghai.
+    - cron: "23 23 * * 0"
+
+permissions:
+  contents: read
+
+jobs:
+  collect:
+    if: github.event_name == 'workflow_dispatch' || vars.COLLECTION_INBOX_WEEKLY != 'off'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Collect museum candidates
+        run: python3 scripts/collection_inbox.py
+      - name: Show candidates in the run summary
+        run: cat drafts/collection_inbox.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload candidate inbox
+        uses: actions/upload-artifact@v4
+        with:
+          name: collection-inbox
+          path: drafts/collection_inbox.md
+          if-no-files-found: error
+          retention-days: 30
