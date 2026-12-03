@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" fill="none">
+  <rect width="400" height="220" fill="#ECE5D8"/>
+  <!-- Sengai Gibon: The Universe (○ △ □) Zen brush-ink composition -->
+  <circle cx="308" cy="112" r="54" stroke="#141413" stroke-width="11" stroke-linecap="round" stroke-dasharray="326 16" opacity="0.92"/>
+  <path d="M204 54 L260 164 L148 164 Z" stroke="#141413" stroke-width="10.5" stroke-linejoin="round" stroke-linecap="round" opacity="0.88"/>
+  <rect x="52" y="64" width="96" height="96" stroke="#141413" stroke-width="10" stroke-linejoin="round" opacity="0.86"/>
+  <!-- Subtle red hanko seal -->
+  <rect x="348" y="168" width="18" height="24" rx="2" fill="#C96442" opacity="0.88"/>
+</svg>

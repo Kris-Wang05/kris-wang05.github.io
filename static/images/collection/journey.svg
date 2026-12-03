@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" fill="none">
+  <!-- Journey (2012): sweeping desert dunes, distant split peak & lone red-cloaked traveler -->
+  <rect width="400" height="220" fill="#E6C9A2"/>
+  <!-- Soft sun halo & distant split mountain -->
+  <circle cx="242" cy="74" r="36" fill="#F6E9D2" opacity="0.82"/>
+  <path d="M168 152 L236 68 L242 84 L248 68 L316 152 Z" fill="#C79B6E"/>
+  <!-- Sweeping dunes -->
+  <path d="M0 148 Q110 118, 224 146 T400 132 V220 H0 Z" fill="#D59A62"/>
+  <path d="M0 176 Q140 146, 286 178 T400 168 V220 H0 Z" fill="#B87646"/>
+  <!-- Solitary red-cloaked traveler & flowing scarf -->
+  <path d="M132 162 L140 136 L148 162 Z" fill="#A8382A"/>
+  <circle cx="140" cy="132" r="3.5" fill="#141413"/>
+  <path d="M144 142 C156 138, 166 146, 178 140" stroke="#C94B38" stroke-width="2.4" stroke-linecap="round"/>
+</svg>

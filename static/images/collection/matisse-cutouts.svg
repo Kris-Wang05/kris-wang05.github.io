@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" fill="none">
+  <rect width="400" height="220" fill="#ECE5D8"/>
+  <!-- Matisse The Cut-Outs: organic paper-cut fronds & coral shapes -->
+  <path d="M58 188 C52 150, 74 128, 96 112 C74 114, 54 98, 52 72 C76 80, 96 76, 110 56 C122 80, 144 84, 168 74 C156 100, 138 112, 118 118 C142 132, 152 156, 142 188 C120 170, 92 170, 58 188 Z" fill="#C96442"/>
+  <path d="M228 42 C248 52, 266 74, 262 104 C284 94, 308 98, 326 116 C302 128, 286 144, 282 170 C262 152, 240 148, 214 156 C224 132, 222 108, 204 88 C218 76, 226 60, 228 42 Z" fill="#5C7060"/>
+  <rect x="164" y="138" width="54" height="54" rx="8" transform="rotate(-11 164 138)" fill="#141413"/>
+  <circle cx="332" cy="54" r="22" fill="#DDD4C4"/>
+  <path d="M318 54 C324 44, 340 44, 346 54 C338 62, 326 62, 318 54 Z" fill="#141413"/>
+</svg>

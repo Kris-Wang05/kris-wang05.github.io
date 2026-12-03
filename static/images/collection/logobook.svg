@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" fill="none">
+  <rect width="400" height="220" fill="#ECE5D8"/>
+  <!-- Logobook: Swiss modernist monochrome mark specimen grid -->
+  <g stroke="#141413" stroke-opacity="0.14" stroke-width="1">
+    <line x1="133" y1="22" x2="133" y2="198"/>
+    <line x1="266" y1="22" x2="266" y2="198"/>
+    <line x1="28" y1="110" x2="372" y2="110"/>
+  </g>
+  <!-- 6 clean monochrome modernist marks -->
+  <circle cx="80" cy="66" r="22" stroke="#141413" stroke-width="8"/>
+  <path d="M180 46 H220 V86 H180 Z M192 58 V74 H208 V58 Z" fill="#141413" fill-rule="evenodd"/>
+  <path d="M320 44 L344 86 H296 Z" fill="#141413"/>
+  <path d="M58 154 C58 138, 102 138, 102 154 C102 170, 58 170, 58 154 Z" stroke="#141413" stroke-width="7"/>
+  <g fill="#141413">
+    <rect x="180" y="136" width="16" height="36"/>
+    <rect x="204" y="136" width="16" height="36"/>
+  </g>
+  <path d="M300 136 L340 136 L320 172 Z" stroke="#141413" stroke-width="7" stroke-linejoin="round"/>
+</svg>

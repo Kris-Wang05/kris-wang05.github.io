@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" fill="none">
+  <!-- Monument Valley (2014): calm isometric impossible architecture & silent tower -->
+  <rect width="400" height="220" fill="#DCE2DB"/>
+  <!-- Isometric floating tower & impossible stairs -->
+  <polygon points="200,32 256,64 200,96 144,64" fill="#F4F1EA"/>
+  <polygon points="144,64 200,96 200,176 144,144" fill="#8DA192"/>
+  <polygon points="256,64 200,96 200,176 256,144" fill="#5C7060"/>
+  <!-- Silent arched doorway -->
+  <path d="M218 156 V126 C218 118, 234 114, 234 122 V148 Z" fill="#1E2420"/>
+  <!-- Connecting isometric bridge -->
+  <polygon points="144,116 104,138 124,150 164,128" fill="#F4F1EA"/>
+  <polygon points="104,138 124,150 124,162 104,150" fill="#C96442"/>
+  <!-- Tiny white conical princess silhouette -->
+  <polygon points="196,68 200,52 204,68" fill="#141413"/>
+  <circle cx="200" cy="49" r="2.2" fill="#C96442"/>
+</svg>

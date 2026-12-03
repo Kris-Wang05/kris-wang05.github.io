@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" fill="none">
+  <!-- Stalker (1979): poetic sepia-moss Zone threshold & still water -->
+  <rect width="400" height="220" fill="#1E211D"/>
+  <!-- Misty Zone sky through crumbling doorway -->
+  <rect x="132" y="28" width="136" height="164" fill="#3B443B"/>
+  <rect x="132" y="128" width="136" height="64" fill="#2A3029"/>
+  <!-- Soft mist horizon -->
+  <ellipse cx="200" cy="118" rx="68" ry="18" fill="#8C9989" opacity="0.28"/>
+  <!-- Ripples on standing water -->
+  <ellipse cx="200" cy="166" rx="44" ry="6" stroke="#C7C2B4" stroke-opacity="0.32" stroke-width="1"/>
+  <ellipse cx="200" cy="166" rx="22" ry="3" stroke="#C7C2B4" stroke-opacity="0.45" stroke-width="1"/>
+  <!-- Quiet solitary figure silhouette -->
+  <circle cx="200" cy="112" r="5" fill="#141413"/>
+  <path d="M192 146 L195 119 H205 L208 146 Z" fill="#141413"/>
+  <!-- Hanging moss & doorway frame -->
+  <path d="M132 28 H268 V192 H132 Z" stroke="#141413" stroke-width="14"/>
+  <path d="M144 35 C146 58, 152 68, 148 86 M158 35 C160 50, 162 56, 160 66" stroke="#5C7060" stroke-width="2" stroke-linecap="round"/>
+</svg>

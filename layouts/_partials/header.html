@@ -1,0 +1,28 @@
+<header class="header">
+  <nav class="kris-nav" aria-label="主导航">
+    <a class="brand-wordmark" id="brand-wordmark" href="{{ site.Home.RelPermalink }}" accesskey="h" aria-label="Kris.zip">
+      <span class="brand-k">K</span><span class="brand-rest">ris<span class="brand-ext">.zip</span></span>
+    </a>
+
+    <ul class="nav-pills">
+      {{- $page := . }}
+      {{- range site.Menus.main }}
+        {{- $href := strings.TrimPrefix "/" .URL | relLangURL }}
+        {{- $active := eq $page.RelPermalink $href }}
+        {{- if eq .Identifier "posts" }}
+          {{- $href = site.Home.RelPermalink }}
+          {{- $active = or $page.IsHome (eq $page.Section "posts") }}
+        {{- end }}
+        <li><a class="pill-btn{{ if $active }} active{{ end }}" href="{{ $href }}"{{ if eq $page.RelPermalink $href }} aria-current="page"{{ end }}>{{ if $active }}<span class="nav-indicator" aria-hidden="true"></span>{{ end }}{{ .Name }}</a></li>
+      {{- end }}
+    </ul>
+
+    <div class="nav-actions">
+      {{- if not site.Params.disableThemeToggle }}
+      <button id="theme-toggle" type="button" accesskey="t" title="切换深浅色" aria-label="切换深浅色">
+        <span class="sun" aria-hidden="true">☀</span><span class="moon" aria-hidden="true">☾</span>
+      </button>
+      {{- end }}
+    </div>
+  </nav>
+</header>

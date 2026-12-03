@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" fill="none">
+  <rect width="400" height="220" fill="#ECE6DA"/>
+  <!-- Lil'Log: serene minimalist research paper & equation sheet -->
+  <rect x="64" y="24" width="272" height="172" rx="10" fill="#F5F1E8" stroke="#141413" stroke-opacity="0.12"/>
+  <rect x="92" y="50" width="120" height="8" rx="4" fill="#141413" opacity="0.84"/>
+  <rect x="92" y="70" width="212" height="4" rx="2" fill="#141413" opacity="0.22"/>
+  <rect x="92" y="82" width="188" height="4" rx="2" fill="#141413" opacity="0.22"/>
+  <!-- Centered math notation block -->
+  <rect x="92" y="100" width="216" height="40" rx="8" fill="#E6DFD2"/>
+  <text x="200" y="125" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="16" fill="#141413">L(θ) = E[ −log p(x | θ) ]</text>
+  <rect x="92" y="156" width="196" height="4" rx="2" fill="#141413" opacity="0.22"/>
+  <rect x="92" y="168" width="140" height="4" rx="2" fill="#C96442" opacity="0.72"/>
+</svg>

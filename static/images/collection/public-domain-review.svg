@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" fill="none">
+  <rect width="400" height="220" fill="#EAE2D3"/>
+  <!-- The Public Domain Review: classical astronomical & archival engraving plate -->
+  <rect x="20" y="18" width="360" height="184" stroke="#141413" stroke-width="1.2" stroke-opacity="0.38"/>
+  <rect x="26" y="24" width="348" height="172" stroke="#141413" stroke-width="0.7" stroke-opacity="0.24"/>
+  <!-- Astrolabe / celestial rings -->
+  <circle cx="200" cy="110" r="62" stroke="#141413" stroke-width="1.4"/>
+  <circle cx="200" cy="110" r="46" stroke="#141413" stroke-width="1" stroke-dasharray="3 4"/>
+  <ellipse cx="200" cy="110" rx="62" ry="24" stroke="#141413" stroke-width="1.2" transform="rotate(-24 200 110)"/>
+  <ellipse cx="200" cy="110" rx="62" ry="24" stroke="#5C7060" stroke-width="1.2" transform="rotate(24 200 110)"/>
+  <line x1="110" y1="110" x2="290" y2="110" stroke="#141413" stroke-width="0.9" stroke-opacity="0.5"/>
+  <line x1="200" y1="36" x2="200" y2="184" stroke="#141413" stroke-width="0.9" stroke-opacity="0.5"/>
+  <circle cx="200" cy="110" r="10" fill="#C96442" opacity="0.88"/>
+  <circle cx="256" cy="82" r="4.5" fill="#141413"/>
+  <circle cx="144" cy="136" r="3.5" fill="#141413"/>
+</svg>

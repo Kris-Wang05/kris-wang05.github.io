@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" fill="none">
+  <!-- The Elements of Typographic Style: Villard classical page proportion canon -->
+  <rect width="400" height="220" fill="#ECE5D8"/>
+  <!-- Open spread -->
+  <rect x="52" y="22" width="148" height="176" fill="#F5F1E8" stroke="#141413" stroke-opacity="0.18"/>
+  <rect x="200" y="22" width="148" height="176" fill="#F5F1E8" stroke="#141413" stroke-opacity="0.18"/>
+  <!-- Classical proportion diagonals -->
+  <g stroke="#C96442" stroke-width="0.9" stroke-opacity="0.52">
+    <line x1="52" y1="198" x2="200" y2="22"/>
+    <line x1="200" y1="22" x2="348" y2="198"/>
+    <line x1="52" y1="198" x2="348" y2="22"/>
+  </g>
+  <!-- Golden-ratio text area rectangles -->
+  <rect x="86" y="48" width="92" height="114" stroke="#141413" stroke-width="1" stroke-opacity="0.32"/>
+  <rect x="222" y="48" width="92" height="114" stroke="#141413" stroke-width="1" stroke-opacity="0.32"/>
+  <!-- Refined serif Aa & Pilcrow -->
+  <text x="132" y="122" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="52" fill="#141413">Aa</text>
+  <text x="268" y="118" text-anchor="middle" font-family="Georgia, serif" font-size="44" fill="#C96442">¶</text>
+</svg>

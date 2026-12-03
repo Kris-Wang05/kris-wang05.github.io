@@ -1,0 +1,128 @@
+baseURL: "https://kris-wang05.github.io/"
+locale: "zh-CN"
+defaultContentLanguage: "zh"
+title: "kris.zip"
+theme: "PaperMod"
+hasCJKLanguage: true
+pagination:
+  pagerSize: 10
+
+enableRobotsTXT: true
+buildDrafts: false
+buildFuture: false
+buildExpired: false
+
+minify:
+  disableXML: true
+  minifyOutput: true
+
+outputs:
+  home:
+    - HTML
+    - RSS
+    - JSON
+
+markup:
+  goldmark:
+    extensions:
+      passthrough:
+        delimiters:
+          block:
+            - - \[
+              - \]
+            - - $$
+              - $$
+          inline:
+            - - \(
+              - \)
+            - - $
+              - $
+        enable: true
+  highlight:
+    noClasses: false
+    style: "monokai"
+
+menu:
+  main:
+    - identifier: posts
+      name: Posts
+      url: /posts/
+      weight: 10
+    - identifier: archives
+      name: Archive
+      url: /archives/
+      weight: 25
+    - identifier: collection
+      name: Collection
+      url: /collection/
+      weight: 20
+    - identifier: about
+      name: About
+      url: /about/
+      weight: 30
+
+params:
+  env: production
+  title: "kris.zip"
+  description: "tech, nature and art"
+  author: "Kris"
+  DateFormat: "2006-01-02"
+  defaultTheme: dark
+  disableThemeToggle: false
+
+  ShowReadingTime: false
+  ShowShareButtons: false
+  ShowPostNavLinks: true
+  ShowBreadCrumbs: false
+  ShowCodeCopyButtons: true
+  ShowWordCount: false
+  ShowRssButtonInSectionTermList: false
+  UseHugoToc: true
+  showtoc: true
+  tocopen: false
+  disableSpecial1stPost: true
+  hidemeta: false
+  hideAuthor: true
+  hideFooter: true
+  disableScrollToTop: true
+  comments: false
+  math: true
+
+  label:
+    text: "Kris.zip"
+
+  assets:
+    favicon: "/favicon.svg"
+    favicon16x16: "/favicon.svg"
+    favicon32x32: "/favicon.svg"
+
+  homeInfoParams:
+    Title: "tech, nature and art"
+    Content: ""
+
+  socialIcons:
+    - name: x
+      title: "X"
+      url: "#"
+    - name: globe
+      title: "小红书"
+      url: "#"
+    - name: github
+      title: "GitHub"
+      url: "https://github.com/Kris-Wang05"
+    - name: email
+      title: "Email"
+      url: "#"
+    - name: rss
+      title: "RSS"
+      url: "/index.xml"
+
+  fuseOpts:
+    isCaseSensitive: false
+    shouldSort: true
+    location: 0
+    distance: 1000
+    threshold: 0.4
+    minMatchCharLength: 0
+    limit: 10
+    keys: ["title", "permalink", "summary", "content"]

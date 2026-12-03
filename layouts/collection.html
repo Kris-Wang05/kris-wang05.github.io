@@ -1,0 +1,68 @@
+{{- define "main" }}
+<section class="kris-collection-page">
+  <header class="collection-hero">
+    <div>
+      <h1 class="page-title">{{ .Title }}</h1>
+      <p class="collection-lead">前 AI 时代的人类手作典藏。</p>
+    </div>
+    <div class="tri-emblem" aria-hidden="true">
+      <svg viewBox="0 0 140 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path class="tri-back" d="M74 22 L122 108 L26 108 Z" fill="var(--sand)"/>
+        <path class="tri-mid" d="M66 30 L110 112 L22 112 Z" stroke="var(--primary)" stroke-width="1.35" stroke-linejoin="round"/>
+        <path class="tri-accent" d="M66 30 L88 112 M44 72 C58 64, 78 64, 96 74" stroke="var(--accent)" stroke-width="1.2" stroke-linecap="round"/>
+      </svg>
+    </div>
+  </header>
+
+  <div class="collection-filters" id="collection-filters">
+    {{- range slice "All" "Art" "Web" "Film" "Books" "Games" }}
+    <button type="button" class="filter-pill{{ if eq . "All" }} active{{ end }}" aria-pressed="{{ eq . "All" }}" data-cat="{{ . }}">{{ . }}</button>
+    {{- end }}
+  </div>
+
+  <div class="collection-grid" id="collection-grid">
+    {{- range hugo.Data.collection }}
+    <article class="collection-card" data-cat="{{ .category }}">
+      {{- if .image }}
+      <div class="collection-thumb">
+        <img src="{{ strings.TrimPrefix "/" .image | relURL }}" alt="{{ .title }}" loading="lazy" />
+      </div>
+      {{- end }}
+      <div class="collection-top">
+        <span class="collection-cat">{{ .category }}</span>
+        <span class="collection-year">{{ .year }}</span>
+      </div>
+      <h2 class="collection-title">
+        {{- if .url }}
+        <a href="{{ .url }}" target="_blank" rel="noopener">{{ .title }}</a>
+        {{- else }}
+        {{ .title }}
+        {{- end }}
+      </h2>
+      <div class="collection-creator">{{ .creator }}</div>
+      <p class="collection-note">{{ .note }}</p>
+    </article>
+    {{- end }}
+  </div>
+</section>
+
+<script>
+  (function () {
+    const btns = document.querySelectorAll("#collection-filters .filter-pill");
+    const cards = document.querySelectorAll("#collection-grid .collection-card");
+    btns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const cat = btn.getAttribute("data-cat");
+        btns.forEach((b) => {
+          b.classList.toggle("active", b === btn);
+          b.setAttribute("aria-pressed", b === btn);
+        });
+        cards.forEach((card) => {
+          const match = cat === "All" || card.getAttribute("data-cat") === cat;
+          card.style.display = match ? "flex" : "none";
+        });
+      });
+    });
+  })();
+</script>
+{{- end }}
